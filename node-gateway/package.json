@@ -1,0 +1,12 @@
+{
+  "name": "shop-gateway",
+  "version": "1.0.0",
+  "description": "Node.js gateway and chat page for the Spring AI shopping assistant",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

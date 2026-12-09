@@ -1,0 +1,10 @@
+com\example\shop\ShopTools.class
+com\example\shop\ChatController$ChatResponse.class
+com\example\shop\ProductRepository.class
+com\example\shop\CartService.class
+com\example\shop\ShopApplication.class
+com\example\shop\ChatController$ChatRequest.class
+com\example\shop\ChatController.class
+com\example\shop\Product.class
+com\example\shop\CartService$CartLine.class
+com\example\shop\DataSeeder.class
